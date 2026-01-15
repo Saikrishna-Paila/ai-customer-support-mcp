@@ -1,0 +1,36 @@
+Third-Party Integrations
+
+Available Integrations:
+
+Slack Integration:
+- Real-time notifications in Slack channels
+- Setup: Settings > Integrations > Slack > Connect
+- Choose which events trigger notifications
+- Use /company commands in Slack
+
+GitHub Integration:
+- Link repositories to projects
+- Automatic issue tracking
+- Pull request notifications
+- Setup: Settings > Integrations > GitHub > Authorize
+
+Google Workspace:
+- Single Sign-On (SSO)
+- Google Drive file attachments
+- Calendar sync for deadlines
+- Setup: Settings > Integrations > Google
+
+Zapier Integration:
+- Connect to 3000+ apps
+- Create automated workflows
+- Triggers: New project, task completed, user added
+- Actions: Create task, send notification, update record
+
+Webhooks:
+- Custom integrations via webhooks
+- POST notifications to your endpoint
+- Configure at Settings > Developer > Webhooks
+- Payload includes event type and relevant data
+
+API for Custom Integrations:
+See our API documentation for building custom integrations.

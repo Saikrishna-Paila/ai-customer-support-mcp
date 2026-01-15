@@ -1,0 +1,34 @@
+Security and Privacy Guide
+
+Data Protection:
+- All data encrypted at rest (AES-256)
+- All connections use TLS 1.3 encryption
+- Daily encrypted backups with 30-day retention
+- SOC 2 Type II certified
+- GDPR and CCPA compliant
+
+Two-Factor Authentication (2FA):
+1. Go to Settings > Security
+2. Click "Enable 2FA"
+3. Scan QR code with authenticator app (Google Authenticator, Authy)
+4. Enter verification code to confirm
+5. Save backup codes in a secure location
+
+Password Requirements:
+- Minimum 8 characters
+- At least one uppercase letter
+- At least one number
+- At least one special character (!@#$%^&*)
+- Cannot reuse last 5 passwords
+
+Session Security:
+- Sessions expire after 24 hours of inactivity
+- Active sessions visible in Settings > Security
+- You can terminate sessions remotely
+
+Data Export and Deletion:
+- Export all your data: Settings > Data > Export
+- Request account deletion: Settings > Account > Delete Account
+- Data deleted within 30 days of request
+
+Report security concerns to security@company.com

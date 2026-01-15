@@ -1,0 +1,23 @@
+Account Setup and Configuration
+
+Creating Your Account:
+1. Visit signup.company.com
+2. Enter your email and create a password
+3. Verify your email by clicking the confirmation link
+4. Complete your profile with name and company details
+5. Choose your subscription plan
+
+Initial Configuration:
+- Set your timezone in Settings > Preferences
+- Enable two-factor authentication for security
+- Add team members under Settings > Team
+- Configure notification preferences
+- Connect integrations (Slack, GitHub, etc.)
+
+Account Tiers:
+- Free: 1 user, basic features, 100 API calls/month
+- Pro: 5 users, advanced features, 10,000 API calls/month
+- Enterprise: Unlimited users, all features, unlimited API calls
+
+Upgrading Your Account:
+Go to Settings > Subscription > Upgrade Plan. Changes take effect immediately and you'll be charged the pro-rated difference.

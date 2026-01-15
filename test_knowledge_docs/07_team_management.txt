@@ -1,0 +1,36 @@
+Team Management Guide
+
+Adding Team Members:
+1. Navigate to Settings > Team
+2. Click "Invite Member"
+3. Enter their email address
+4. Select their role (Admin, Editor, Viewer)
+5. Click Send Invitation
+
+User Roles and Permissions:
+- Owner: Full access, billing, can delete account
+- Admin: Manage users, settings, all features
+- Editor: Create and edit content, limited settings
+- Viewer: Read-only access to content
+
+Managing Permissions:
+1. Go to Settings > Team
+2. Click on a team member's name
+3. Adjust their role or specific permissions
+4. Save changes
+
+Removing Team Members:
+1. Go to Settings > Team
+2. Find the user to remove
+3. Click the three dots menu
+4. Select "Remove from Team"
+5. Confirm removal
+
+Note: Removing a user transfers their content to the team owner.
+
+Team Collaboration Features:
+- Shared workspaces
+- Real-time collaboration
+- Comments and mentions
+- Activity history
+- Team analytics dashboard

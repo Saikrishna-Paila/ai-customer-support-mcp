@@ -1,0 +1,38 @@
+Mobile App Guide
+
+Download Our App:
+- iOS: Search "Company App" in App Store
+- Android: Search "Company App" in Google Play Store
+- Minimum requirements: iOS 14+ or Android 10+
+
+Mobile Features:
+- View and edit all projects
+- Real-time notifications
+- Offline mode for viewing
+- Camera integration for attachments
+- Biometric login (Face ID, fingerprint)
+
+Setting Up Mobile App:
+1. Download and install the app
+2. Open app and tap "Sign In"
+3. Enter your email and password
+4. Enable push notifications when prompted
+5. Set up biometric login for quick access
+
+Syncing Data:
+- Data syncs automatically when online
+- Pull down to refresh manually
+- Offline changes sync when reconnected
+- Conflicts show comparison dialog
+
+Push Notifications:
+- Customize in app Settings > Notifications
+- Choose notification types
+- Set quiet hours
+- Enable/disable sounds
+
+Mobile App Troubleshooting:
+- Force close and reopen app
+- Check for app updates
+- Clear app cache in device settings
+- Reinstall if issues persist

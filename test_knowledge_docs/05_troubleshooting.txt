@@ -1,0 +1,33 @@
+Troubleshooting Common Issues
+
+App Not Loading:
+1. Clear your browser cache and cookies
+2. Try a different browser (Chrome, Firefox, Safari)
+3. Disable browser extensions temporarily
+4. Check if JavaScript is enabled
+5. Try incognito/private browsing mode
+
+Slow Performance:
+- Check your internet connection speed
+- Close unused browser tabs
+- Disable unnecessary integrations
+- Contact support if issues persist
+
+Login Problems:
+- Verify caps lock is off
+- Use the password reset feature
+- Check if your account is locked (5 failed attempts = 15 min lockout)
+- Ensure cookies are enabled
+
+Data Not Syncing:
+- Refresh the page
+- Check your sync settings
+- Verify API connection status
+- Look for error messages in the console
+
+Mobile App Issues:
+- Update to the latest app version
+- Clear app cache
+- Reinstall the app if problems continue
+
+Report persistent issues to support@company.com with screenshots and browser console logs.

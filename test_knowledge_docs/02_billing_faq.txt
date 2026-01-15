@@ -1,0 +1,26 @@
+Billing and Payments FAQ
+
+Payment Methods Accepted:
+- Credit Cards (Visa, MasterCard, American Express)
+- Debit Cards
+- PayPal
+- Bank Transfer (for annual plans only)
+
+Billing Cycle:
+- Monthly plans are billed on the same date each month
+- Annual plans are billed once per year with a 20% discount
+- Invoices are sent via email 3 days before charge
+
+How to Update Payment Method:
+1. Log into your account
+2. Go to Settings > Billing
+3. Click "Update Payment Method"
+4. Enter new card details
+5. Click Save
+
+Refund Policy:
+- Full refund within 30 days of purchase
+- Pro-rated refunds for annual plans after 30 days
+- No refunds for usage-based charges
+
+For billing disputes, email billing@company.com with your account ID.
