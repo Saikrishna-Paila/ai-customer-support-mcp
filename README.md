@@ -1,8 +1,23 @@
+<p align="center">
+  <img src="https://img.icons8.com/3d-fluency/94/customer-support.png" alt="AI Customer Support Logo" width="120"/>
+</p>
+
+<h1 align="center">AI Customer Support Agent</h1>
+
+<p align="center">
+  <strong>Intelligent Support Powered by Claude AI with MCP (Model Context Protocol)</strong>
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> •
+  <a href="#demo">Demo</a> •
+  <a href="#architecture">Architecture</a> •
+  <a href="#installation">Installation</a> •
+  <a href="#usage">Usage</a> •
+  <a href="#tech-stack">Tech Stack</a>
+</p>
+
 <div align="center">
-
-# 🤖 AI Customer Support Agent
-
-### Intelligent Support Powered by Claude AI with MCP (Model Context Protocol)
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
@@ -14,9 +29,11 @@
 [![Qdrant](https://img.shields.io/badge/Qdrant-Vector_DB-DC382D?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI4IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI0IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPgo=&logoColor=white)](https://qdrant.tech)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16+-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
 
-<br />
-
-**[Features](#-features) • [Demo](#-screenshots) • [Architecture](#-architecture) • [Quick Start](#-quick-start) • [API](#-api-reference)**
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License"/>
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/>
+  <img src="https://img.shields.io/badge/Project-5%20of%2012-blue.svg?style=flat-square" alt="Project 5"/>
+</p>
 
 <br />
 
@@ -71,11 +88,13 @@
 
 <br />
 
-<img src="https://modelcontextprotocol.io/logo.png" width="180" alt="MCP" />
+<img src="https://mintlify.s3.us-west-1.amazonaws.com/mcp/logo/light.svg" width="200" alt="MCP Logo" />
 
 **Model Context Protocol**
 <br />
 *The open standard for connecting AI to tools*
+
+[![MCP Docs](https://img.shields.io/badge/MCP-Documentation-8B5CF6?style=flat-square&logo=gitbook&logoColor=white)](https://modelcontextprotocol.io)
 
 </div>
 
