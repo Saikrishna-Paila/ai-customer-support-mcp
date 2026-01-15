@@ -42,45 +42,45 @@
 <table>
 <tr>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/anthropic/CC785C" width="48" height="48" alt="Anthropic" />
+<img src="https://avatars.githubusercontent.com/u/76263028?s=200&v=4" width="48" height="48" alt="Anthropic" />
 <br /><b>Claude AI</b>
 </td>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" />
 <br /><b>Python</b>
 </td>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/fastapi/009688" width="48" height="48" alt="FastAPI" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="48" height="48" alt="FastAPI" />
 <br /><b>FastAPI</b>
 </td>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/react/61DAFB" width="48" height="48" alt="React" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" />
 <br /><b>React</b>
 </td>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/typescript/3178C6" width="48" height="48" alt="TypeScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" />
 <br /><b>TypeScript</b>
 </td>
 </tr>
 <tr>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="PostgreSQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" />
 <br /><b>PostgreSQL</b>
 </td>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/redis/DC382D" width="48" height="48" alt="Redis" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="48" height="48" alt="Redis" />
 <br /><b>Redis</b>
 </td>
 <td align="center" width="120">
-<img src="https://qdrant.tech/img/brand-resources-logos/logomark.svg" width="48" height="48" alt="Qdrant" />
+<img src="https://avatars.githubusercontent.com/u/73504361?s=200&v=4" width="48" height="48" alt="Qdrant" />
 <br /><b>Qdrant</b>
 </td>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="48" height="48" alt="Tailwind" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind" />
 <br /><b>Tailwind</b>
 </td>
 <td align="center" width="120">
-<img src="https://cdn.simpleicons.org/docker/2496ED" width="48" height="48" alt="Docker" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" />
 <br /><b>Docker</b>
 </td>
 </tr>
