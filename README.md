@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.icons8.com/3d-fluency/94/customer-support.png" alt="AI Customer Support Logo" width="120"/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="AI Customer Support" width="120"/>
 </p>
 
 <h1 align="center">AI Customer Support Agent</h1>
@@ -88,7 +88,7 @@
 
 <br />
 
-<img src="https://mintlify.s3.us-west-1.amazonaws.com/mcp/logo/light.svg" width="200" alt="MCP Logo" />
+<img src="https://mintlify.s3.us-west-1.amazonaws.com/mcp/logo/dark.svg" width="200" alt="MCP Logo" />
 
 **Model Context Protocol**
 <br />
